@@ -1,0 +1,5 @@
+"Location","Model","Calibration","Forecast Date","Winkler Score"
+"US","ARIMA",75,2020-05-11,2915.8
+"US","GAM",75,2020-05-11,1545.13
+"US","GLM",75,2020-05-11,78133.17
+"US","Prophet",75,2020-05-11,41175.09

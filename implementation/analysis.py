@@ -15,17 +15,15 @@ import matplotlib.pyplot as plt
 from scipy.integrate import solve_ivp
 from scipy.optimize import least_squares
 
-DAY = np.arange(1, 15)
-Y = np.array([3, 8, 28, 75, 221, 293, 266, 237, 186, 125, 69, 28, 10, 5])
-RECOVERY = [0, 0, 0, 0, 9, 24, 66, 126, 168, 221, 239, 220, 176, 123]
+import pandas as pd
+DATA = Path(__file__).resolve().parents[1] / "data"
+table = pd.read_csv(DATA / "report_table_1.csv")
+DAY = table.Day.to_numpy()
+Y = table.Infected.to_numpy()
+RECOVERY = table.Recovery.to_numpy()
 ERRORS = ["Normal", "Poisson", "Negative binomial"]
-# Rows within each model follow ERRORS. Columns are MAE, MSE, coverage (%) and WIS.
-REPORT = {
-    "SEIR": [(58.71,5911.97,100,33.57), (56.84,5991.46,28.57,52.08), (59.67,6532.53,85.71,40.86)],
-    "GLM": [(56.08,5259.21,100,31.94), (56.27,6069.88,35.71,51.17), (60.18,7507.83,78.57,42.97)],
-    "Richards": [(60.34,6127.93,100,33.21), (56.35,5913.08,28.57,51.25), (63.21,8358.01,85.71,45.83)],
-    "Gompertz": [(29.65,1278.64,100,17.86), (24.22,862.76,42.89,17.77), (36.32,1839.32,100,45.83)]
-}
+scores = pd.read_csv(DATA / "report_table_6.csv")
+REPORT = {name: part.iloc[:,2:].to_numpy().tolist() for name,part in scores.groupby("Model",sort=False)}
 
 
 def write(path, header, rows):
@@ -132,7 +130,7 @@ def refit(out):
 
 
 if __name__=="__main__":
-    out=Path("results")
+    out=Path("outputs")
     out.mkdir(exist_ok=True)
     observed_and_report(out)
     refit(out)

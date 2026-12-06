@@ -1,0 +1,13 @@
+Model,Error,MAE,MSE,PI95_coverage_pct,WIS
+SEIR,Normal,58.71,5911.97,100.0,33.57
+SEIR,Poisson,56.84,5991.46,28.57,52.08
+SEIR,Negative binomial,59.67,6532.53,85.71,40.86
+GLM,Normal,56.08,5259.21,100.0,31.94
+GLM,Poisson,56.27,6069.88,35.71,51.17
+GLM,Negative binomial,60.18,7507.83,78.57,42.97
+Richards,Normal,60.34,6127.93,100.0,33.21
+Richards,Poisson,56.35,5913.08,28.57,51.25
+Richards,Negative binomial,63.21,8358.01,85.71,45.83
+Gompertz,Normal,29.65,1278.64,100.0,17.86
+Gompertz,Poisson,24.22,862.76,42.89,17.77
+Gompertz,Negative binomial,36.32,1839.32,100.0,45.83

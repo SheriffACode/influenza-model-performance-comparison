@@ -1,0 +1,61 @@
+"Location","Calibration","Date","Metric","Baseline Model","Comparison Model","Skill Score"
+"US",75,2020-05-11,"MSE","GLM","Prophet",21.38
+"US",75,2020-05-11,"MAE","GLM","Prophet",11.27
+"US",75,2020-05-11,"WIS","GLM","Prophet",24.6
+"US",75,2020-05-11,"PI","GLM","Prophet",-Inf
+"US",75,2020-05-11,"Winkler Score","GLM","Prophet",47.3
+"US",75,2020-05-11,"MSE","GAM","Prophet",-2678.59
+"US",75,2020-05-11,"MAE","GAM","Prophet",-487.45
+"US",75,2020-05-11,"WIS","GAM","Prophet",-736.22
+"US",75,2020-05-11,"PI","GAM","Prophet",92.85
+"US",75,2020-05-11,"Winkler Score","GAM","Prophet",-2564.83
+"US",75,2020-05-11,"MSE","ARIMA","Prophet",-4117.09
+"US",75,2020-05-11,"MAE","ARIMA","Prophet",-631.87
+"US",75,2020-05-11,"WIS","ARIMA","Prophet",-580.59
+"US",75,2020-05-11,"PI","ARIMA","Prophet",93.33
+"US",75,2020-05-11,"Winkler Score","ARIMA","Prophet",-1312.14
+"US",75,2020-05-11,"MSE","Prophet","GLM",21.38
+"US",75,2020-05-11,"MAE","Prophet","GLM",11.27
+"US",75,2020-05-11,"WIS","Prophet","GLM",24.6
+"US",75,2020-05-11,"PI","Prophet","GLM",-Inf
+"US",75,2020-05-11,"Winkler Score","Prophet","GLM",47.3
+"US",75,2020-05-11,"MSE","GAM","GLM",-3434.36
+"US",75,2020-05-11,"MAE","GAM","GLM",-562.07
+"US",75,2020-05-11,"WIS","GAM","GLM",-1009.04
+"US",75,2020-05-11,"PI","GAM","GLM",100
+"US",75,2020-05-11,"Winkler Score","GAM","GLM",-4956.74
+"US",75,2020-05-11,"MSE","ARIMA","GLM",-5264.14
+"US",75,2020-05-11,"MAE","ARIMA","GLM",-724.84
+"US",75,2020-05-11,"WIS","ARIMA","GLM",-802.64
+"US",75,2020-05-11,"PI","ARIMA","GLM",100
+"US",75,2020-05-11,"Winkler Score","ARIMA","GLM",-2579.65
+"US",75,2020-05-11,"MSE","Prophet","GAM",-2678.59
+"US",75,2020-05-11,"MAE","Prophet","GAM",-487.45
+"US",75,2020-05-11,"WIS","Prophet","GAM",-736.22
+"US",75,2020-05-11,"PI","Prophet","GAM",92.85
+"US",75,2020-05-11,"Winkler Score","Prophet","GAM",-2564.83
+"US",75,2020-05-11,"MSE","GLM","GAM",-3434.36
+"US",75,2020-05-11,"MAE","GLM","GAM",-562.07
+"US",75,2020-05-11,"WIS","GLM","GAM",-1009.04
+"US",75,2020-05-11,"PI","GLM","GAM",100
+"US",75,2020-05-11,"Winkler Score","GLM","GAM",-4956.74
+"US",75,2020-05-11,"MSE","ARIMA","GAM",-51.77
+"US",75,2020-05-11,"MAE","ARIMA","GAM",-24.58
+"US",75,2020-05-11,"WIS","ARIMA","GAM",18.61
+"US",75,2020-05-11,"PI","ARIMA","GAM",6.67
+"US",75,2020-05-11,"Winkler Score","ARIMA","GAM",47.01
+"US",75,2020-05-11,"MSE","Prophet","ARIMA",-4117.09
+"US",75,2020-05-11,"MAE","Prophet","ARIMA",-631.87
+"US",75,2020-05-11,"WIS","Prophet","ARIMA",-580.59
+"US",75,2020-05-11,"PI","Prophet","ARIMA",93.33
+"US",75,2020-05-11,"Winkler Score","Prophet","ARIMA",-1312.14
+"US",75,2020-05-11,"MSE","GLM","ARIMA",-5264.14
+"US",75,2020-05-11,"MAE","GLM","ARIMA",-724.84
+"US",75,2020-05-11,"WIS","GLM","ARIMA",-802.64
+"US",75,2020-05-11,"PI","GLM","ARIMA",100
+"US",75,2020-05-11,"Winkler Score","GLM","ARIMA",-2579.65
+"US",75,2020-05-11,"MSE","GAM","ARIMA",-51.77
+"US",75,2020-05-11,"MAE","GAM","ARIMA",-24.58
+"US",75,2020-05-11,"WIS","GAM","ARIMA",18.61
+"US",75,2020-05-11,"PI","GAM","ARIMA",6.67
+"US",75,2020-05-11,"Winkler Score","GAM","ARIMA",47.01

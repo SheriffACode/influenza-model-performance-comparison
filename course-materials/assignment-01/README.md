@@ -1,0 +1,5 @@
+# Assignment 1 | SIR, SEIR and staged recovery
+
+From the repository root in MATLAB, run `addpath('course-materials')` and `run_assignments(1:4)`. The [source](source/) folder preserves the coursework separately. The integrated runner isolates repeated function names and corrects the recovery flow. The exercises draw on course examples.
+
+[All assignments](../) · [Final project](../../)

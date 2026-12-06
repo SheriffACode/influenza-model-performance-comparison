@@ -1,0 +1,5 @@
+assignment,stage,model,MAE,MSE,Coverage (%),WIS
+3,Calibration,NLS,5.6929,48.2741,94.12,3.2522
+3,Calibration,Poisson MLE,5.7339,59.6896,58.82,3.8702
+3,Forecast,NLS,136.1902,24018.4767,20.0,106.5195
+3,Forecast,Poisson MLE,65.4426,7980.3007,60.0,53.3731

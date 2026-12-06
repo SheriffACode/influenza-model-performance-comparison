@@ -1,0 +1,19 @@
+"Location","Calibration","Metric","Baseline Model","Comparison Model","Skill Score"
+"US",75,"Avg. AICc","GAM","GLM",-72.67
+"US",75,"Avg. AIC","GAM","GLM",-99.41
+"US",75,"Avg. BIC","GAM","GLM",-71.9
+"US",75,"Avg. AICc","ARIMA","GLM",-61.51
+"US",75,"Avg. AIC","ARIMA","GLM",-61.5
+"US",75,"Avg. BIC","ARIMA","GLM",-61.48
+"US",75,"Avg. AICc","GLM","GAM",-72.67
+"US",75,"Avg. AIC","GLM","GAM",-99.41
+"US",75,"Avg. BIC","GLM","GAM",-71.9
+"US",75,"Avg. AICc","ARIMA","GAM",6.46
+"US",75,"Avg. AIC","ARIMA","GAM",19.01
+"US",75,"Avg. BIC","ARIMA","GAM",6.06
+"US",75,"Avg. AICc","GLM","ARIMA",-61.51
+"US",75,"Avg. AIC","GLM","ARIMA",-61.5
+"US",75,"Avg. BIC","GLM","ARIMA",-61.48
+"US",75,"Avg. AICc","GAM","ARIMA",6.46
+"US",75,"Avg. AIC","GAM","ARIMA",19.01
+"US",75,"Avg. BIC","GAM","ARIMA",6.06

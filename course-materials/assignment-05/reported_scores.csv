@@ -1,0 +1,5 @@
+assignment,stage,model,MAE,MSE,Coverage (%),WIS
+5,Calibration,Poisson,3.911765,24.25,100.0,2.230592
+5,Calibration,Negative binomial,3.823529,22.764706,100.0,2.333766
+5,Forecast,Poisson,281.8,114693.0,0.0,255.080656
+5,Forecast,Negative binomial,268.85,103816.225,20.0,204.346522

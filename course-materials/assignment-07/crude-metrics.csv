@@ -1,0 +1,5 @@
+"Location","Model","Date","Calibration","MSE","MAE","PI","WIS","AICc","AIC","BIC","Non.Seasonal.Specification","Intercept","Q","df","p.Value"
+"US","ARIMA","2020-05-11",75,NA,NA,NA,NA,645.01,644.82,649.23,"ARIMA(0,2,1)",1,16.21,9,0.06
+"US","GAM","2020-05-11",75,NA,NA,NA,NA,603.32,522.25,609.87,NA,NA,NA,NA,NA
+"US","GLM","2020-05-11",75,NA,NA,NA,NA,1041.74,1041.4,1048.35,NA,NA,NA,NA,NA
+"US","Prophet","2020-05-11",75,261837.96,410.46,96,249.19,NA,NA,NA,NA,NA,NA,NA,NA

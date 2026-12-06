@@ -1,0 +1,5 @@
+assignment,stage,model,MAE,MSE,Coverage (%),WIS
+4,Calibration,Normal,12.6811763,587.488555,92.8571429,9.95597071
+4,Calibration,Negative binomial,11.6336186,628.077965,94.2857143,8.05925057
+4,Forecast,Normal,478.712807,335374.484,6.666666667,441.825414
+4,Forecast,Negative binomial,592.8949206,497409.2262,3.333333333,537.2213478
