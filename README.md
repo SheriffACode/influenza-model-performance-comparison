@@ -5,7 +5,7 @@
 **Fall 2024 · Georgia State University**  
 Sheriff Akeeb, Fadil-Rahman Ibrahim and Gerardo Chowell
 
-[Implementation](implementation/) · [Data and provenance](data/) · [Results](results/) · [Seven assignments](course-materials/)
+[Read the final report](report/Influenza_Final_Report.pdf) · [Implementation](implementation/) · [Data and provenance](data/) · [Results](results/) · [Seven assignments](course-materials/)
 
 ![Mean absolute error and coverage for all twelve fits](results/performance.png)
 
